@@ -1,0 +1,30 @@
+{
+  "name": "mmm-pieria",
+  "version": "1.0.0",
+  "description": "MagicMirror² module that shows the current artwork and its museum placard from a Pieria server.",
+  "main": "MMM-Pieria.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "MagicMirror",
+    "art",
+    "museum",
+    "pieria",
+    "public-domain",
+    "self-hosted"
+  ],
+  "author": "Pieria",
+  "homepage": "https://github.com/pieria-art/MMM-Pieria#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pieria-art/MMM-Pieria.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pieria-art/MMM-Pieria/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0"
+}
